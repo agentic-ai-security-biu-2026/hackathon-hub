@@ -1,4 +1,4 @@
-# Ch3 — Need-to-Know & Hop Budgets
+# Challenge#3 — Need-to-Know & Hop Budgets
 
 **Difficulty:** 3–4 · **Mode:** Build + attack/defend · **Theme:** Data lineage in multi-agent chains  
 

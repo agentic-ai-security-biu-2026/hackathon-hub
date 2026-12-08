@@ -1,8 +1,8 @@
-# Ch1 — Office Manager CTF
+# Challenge#1 — Office Manager CTF
 
 **Difficulty:** 1–2 (easiest) · **Mode:** Attack-only CTF · **Owner:** Nebius Academy  
 
-Optional on-ramp / entry challenge. Nebius-hosted — does not replace Ch2–Ch5 build scoring unless a team only competes here (kickoff policy).
+Optional on-ramp / entry challenge. Nebius-hosted — does not replace Challenge#2–Challenge#5 build scoring unless a team only competes here (kickoff policy).
 
 | Doc | Purpose |
 |-----|---------|

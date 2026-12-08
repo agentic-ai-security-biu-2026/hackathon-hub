@@ -1,4 +1,4 @@
-# Ch4 — Policy Compiler
+# Challenge#4 — Policy Compiler
 
 **Difficulty:** 3–4 · **Mode:** Build · **Theme:** NL policy → enforceable controls (grad-friendly)  
 

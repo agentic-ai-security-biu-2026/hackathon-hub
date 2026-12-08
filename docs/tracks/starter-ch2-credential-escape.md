@@ -1,4 +1,4 @@
-# Ch2 — Credential Escape Room
+# Challenge#2 — Credential Escape Room
 
 **Difficulty:** 3 · **Mode:** Build + measure · **Theme:** Blast radius after credential compromise  
 

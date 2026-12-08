@@ -251,7 +251,8 @@ img {
   font-family: var(--font-display);
   font-weight: 700;
   color: var(--accent);
-  font-size: 0.95rem;
+  font-size: 0.85rem;
+  white-space: nowrap;
 }
 
 .track-list .title {

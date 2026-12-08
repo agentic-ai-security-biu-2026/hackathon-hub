@@ -1,4 +1,4 @@
-# Ch5 — Seven Layers Deep
+# Challenge#5 — Seven Layers Deep
 
 **Difficulty:** 5 (hardest) · **Mode:** Build + red-team · **Theme:** Defense-in-depth for an insecure agent  
 

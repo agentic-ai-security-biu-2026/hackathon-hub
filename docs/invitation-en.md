@@ -16,21 +16,23 @@ Collaboration: **Red Hat**, **Nebius**, **Bar-Ilan University Faculty of Compute
 |-----------|----------------|
 | **Kickoff** | **Sunday, 13 December 2026**, Bar-Ilan University |
 | Arrival & registration | 09:30–10:00 |
-| Opening & intro talks | 10:00–13:00 |
-| Team formation & start of work | 13:00–15:00 |
+| Opening & intro talks | 10:00–12:10 |
+| Team formation & Break → start of work | 12:10–15:00 |
 | **Build period** | ~1.5 weeks (teams of **3–6**) |
 | **Submission deadline** | **22 December 2026, 23:59** |
 | **Closing & winners** | Following week · **Red Hat offices, Raanana** |
 
 ## Challenges (by difficulty)
 
+**Teams choose one** of the five challenges below (easiest → hardest). You are not expected to complete every challenge.
+
 | # | Challenge | Diff | Notes |
 |---|-----------|------|-------|
-| **Ch1** | **Office Manager CTF** | 1–2 | Nebius-owned attack on-ramp |
-| **Ch2** | **Credential Escape Room** | 3 | Blast-radius containment after credential compromise |
-| **Ch3** | **Need-to-Know & Hop Budgets** | 3–4 | Data lineage / envelopes in multi-agent chains |
-| **Ch4** | **Policy Compiler** | 3–4 | NL policy → enforceable controls (grad-friendly) |
-| **Ch5** | **Seven Layers Deep** | 5 | Defense-in-depth hardening (hardest) |
+| **Challenge#1** | **Office Manager CTF** | 1–2 | Nebius-owned attack on-ramp |
+| **Challenge#2** | **Credential Escape Room** | 3 | Blast-radius containment after credential compromise |
+| **Challenge#3** | **Need-to-Know & Hop Budgets** | 3–4 | Data lineage / envelopes in multi-agent chains |
+| **Challenge#4** | **Policy Compiler** | 3–4 | NL policy → enforceable controls (grad-friendly) |
+| **Challenge#5** | **Seven Layers Deep** | 5 | Defense-in-depth hardening (hardest) |
 
 Each challenge repo includes a full `GUIDE.md` (expectations, grading, install).
 
