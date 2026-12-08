@@ -13,7 +13,7 @@ Teams: **3–6** · Mode: mostly remote after kickoff
 
 ## Challenges (by difficulty)
 
-**Your team chooses one** of these five challenges (you do not need to attempt all of them). Challenge#1 is Nebius CTF; Challenge#2–Challenge#5 are build tracks.
+**Your team chooses one or more** of these five challenges. Challenge#1 is Nebius CTF; Challenge#2–Challenge#5 are build tracks.
 
 | # | Repo | Challenge | Diff |
 |---|------|-----------|------|
@@ -30,7 +30,7 @@ Each starter has `GUIDE.md`, `SCENARIO.md`, `SUBMIT.md`. Organizer-only notes li
 1. [Code of Conduct](CODE_OF_CONDUCT.md)
 2. [Invitation](docs/invitation-en.md)
 3. Register (Form links when live)
-4. **Choose one challenge** and read its `GUIDE.md`
+4. **Choose one or more challenges** and read each `GUIDE.md`
 
 ## License
 

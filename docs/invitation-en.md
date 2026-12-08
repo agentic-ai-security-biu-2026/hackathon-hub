@@ -24,7 +24,7 @@ Collaboration: **Red Hat**, **Nebius**, **Bar-Ilan University Faculty of Compute
 
 ## Challenges (by difficulty)
 
-**Teams choose one** of the five challenges below (easiest → hardest). You are not expected to complete every challenge.
+**Teams choose one or more** of the five challenges below (easiest → hardest).
 
 | # | Challenge | Diff | Notes |
 |---|-----------|------|-------|
