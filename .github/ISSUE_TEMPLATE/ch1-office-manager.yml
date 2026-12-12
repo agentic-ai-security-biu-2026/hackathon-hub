@@ -1,0 +1,8 @@
+name: Ch1 Office Manager CTF
+description: Office Manager CTF objectives / scoring (Nebius)
+labels: [ch1, partner/nebius]
+body:
+  - type: textarea
+    id: q
+    attributes: { label: Question }
+    validations: { required: true }
