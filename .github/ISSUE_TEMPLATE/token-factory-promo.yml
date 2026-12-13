@@ -1,0 +1,46 @@
+name: Token Factory promo code
+description: Request a Nebius Token Factory promo code for your team
+title: 'request for Token Factory promo code - "Team Name"'
+labels: [llm-nebius, partner/nebius]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Replace `"Team Name"` in the issue **title** with your real team name (keep the quotes).
+        Setup slides: https://docs.google.com/presentation/d/10in1Cff0looQIkXbNp2tWQ8TDnC1oBJa/preview?slide=id.p1
+        Full guide: https://github.com/agentic-ai-security-biu-2026/hackathon-hub/blob/main/docs/nebius-token-factory-quickstart.md
+  - type: input
+    id: team_name
+    attributes:
+      label: Team name
+      description: Same name as in the issue title
+    validations:
+      required: true
+  - type: input
+    id: lead_email
+    attributes:
+      label: Team lead email
+      description: We will email the promo code to this address
+      placeholder: lead@example.com
+    validations:
+      required: true
+  - type: input
+    id: team_slug
+    attributes:
+      label: Team slug (optional)
+      description: e.g. red-agents — if you already have one
+  - type: dropdown
+    id: challenges
+    attributes:
+      label: Challenge(s) you plan to use TF for
+      multiple: true
+      options:
+        - Challenge#2 Credential Escape
+        - Challenge#3 Need-to-Know
+        - Challenge#4 Policy Compiler
+        - Challenge#5 Seven Layers
+        - Not sure yet
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes (optional)
