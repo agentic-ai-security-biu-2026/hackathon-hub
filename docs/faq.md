@@ -9,4 +9,4 @@ Stub. Update during the event.
 ## Infra
 
 - OpenShift demo: per-team namespace; no cluster-admin; see demo-platform-safety.md
-- Nebius Token Factory: keys after Form 2; Ch1 is Nebius-supported
+- Nebius Token Factory: see [nebius-token-factory-quickstart.md](nebius-token-factory-quickstart.md) (setup slides + hub issue for a promo code). Ch1 CTF is Nebius-hosted separately.

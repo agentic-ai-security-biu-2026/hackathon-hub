@@ -15,3 +15,7 @@ Optional on-ramp / entry challenge. Nebius-hosted — does not replace Challenge
 ## License
 
 Apache-2.0 — see `LICENSE`.
+
+## Nebius Token Factory (other challenges)
+
+For Challenge#2–#5 optional LLM: **[Nebius Token Factory quickstart](../nebius-token-factory-quickstart.md)**.

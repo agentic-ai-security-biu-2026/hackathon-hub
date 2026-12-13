@@ -32,14 +32,20 @@ Shared OpenShell + MCP/tool gateway stub: [`lab`](https://github.com/agentic-ai-
 
 Clone **`lab` as a sibling** of your starter so `../lab` resolves (see the starter README quick start).
 
+## Nebius Token Factory
+
+Account setup + how to request a **promo code**: **[docs/nebius-token-factory-quickstart.md](docs/nebius-token-factory-quickstart.md)**  
+(Slides + hub issue titled `request for Token Factory promo code - "Team Name"` with the team lead’s email.)
+
 ## Start here
 
 1. [Code of Conduct](CODE_OF_CONDUCT.md)
 2. [Invitation](docs/invitation-en.md)
 3. Register (Form links when live)
-4. **Choose one or more challenges** → open that starter’s **README** → then `GUIDE.md`
-5. Before the deadline: follow **[How to submit](docs/submission.md)** (private build OK → public `chN-<team-slug>` + demo link)
-6. Questions / blockers: [New hub issue](https://github.com/agentic-ai-security-biu-2026/hackathon-hub/issues/new/choose) (`starter-bug`, `challenge-concept`, `infra`, `llm-nebius`, `grad-paper`)
+4. **[Nebius Token Factory](docs/nebius-token-factory-quickstart.md)** — account setup + promo-code request (optional LLM for build tracks)
+5. **Choose one or more challenges** → open that starter’s **README** → then `GUIDE.md`
+6. Before the deadline: follow **[How to submit](docs/submission.md)** (private build OK → public `chN-<team-slug>` + demo link)
+7. Questions / blockers: [New hub issue](https://github.com/agentic-ai-security-biu-2026/hackathon-hub/issues/new/choose) (`starter-bug`, `challenge-concept`, `infra`, `llm-nebius`, `grad-paper`)
 
 Judging overview: [JUDGING.md](JUDGING.md) (RH transition weights for Challenge#2–#5; Challenge#1 is Nebius).
 

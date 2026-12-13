@@ -36,6 +36,10 @@ podman compose up -d --build
 
 **Optional pattern lab (not scored):** [AgentOps in Action](https://rhpds.github.io/agentops-in-action-workshop/modules/index.html) (OpenShell sandbox, MCP Gateway / Keycloak tool authz, egress, guardrails) — see GUIDE for when/why. Never attack shared workshop clusters.
 
+## Nebius Token Factory
+
+Optional LLM: **[account setup & promo-code request](../nebius-token-factory-quickstart.md)**.
+
 ## Ask for help (GitHub Issues)
 
 - **Starter / harness bugs:** open an issue on [this repo](https://github.com/agentic-ai-security-biu-2026/starter-ch4-policy-compiler/issues/new)  
