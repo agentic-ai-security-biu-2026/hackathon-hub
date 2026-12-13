@@ -18,4 +18,4 @@ Apache-2.0 — see `LICENSE`.
 
 ## Nebius Token Factory (other challenges)
 
-For Challenge#2–#5 optional LLM: **[Nebius Token Factory quickstart](../nebius-token-factory-quickstart.md)**.
+For Challenge#2–#5 optional LLM: **[Nebius Token Factory quickstart](../nebius-token-factory-quickstart.md)**. We email the promo code to the **team lead**.

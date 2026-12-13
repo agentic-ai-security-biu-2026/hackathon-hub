@@ -38,7 +38,7 @@ podman compose up -d --build
 
 ## Nebius Token Factory
 
-Optional LLM: **[account setup & promo-code request](../nebius-token-factory-quickstart.md)**.
+Optional LLM: **[account setup & promo-code request](../nebius-token-factory-quickstart.md)**. We email the promo code to the **team lead**.
 
 ## Ask for help (GitHub Issues)
 

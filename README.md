@@ -35,7 +35,7 @@ Clone **`lab` as a sibling** of your starter so `../lab` resolves (see the start
 ## Nebius Token Factory
 
 Account setup + how to request a **promo code**: **[docs/nebius-token-factory-quickstart.md](docs/nebius-token-factory-quickstart.md)**  
-(Slides + hub issue titled `request for Token Factory promo code - "Team Name"` with the team lead’s email.)
+(Slides + hub issue titled `request for Token Factory promo code - "Team Name"` with the team lead’s email — we email the promo code to the team lead.)
 
 ## Start here
 

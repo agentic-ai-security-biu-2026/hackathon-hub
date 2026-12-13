@@ -20,7 +20,7 @@ Open a **hackathon-hub** issue so organizers can issue a team promo code.
 3. In the body, include the **team lead’s email** (required).
 4. Add team slug / challenge(s) if you already know them.
 
-One request per team. Do not post keys or promo codes in public issue comments after you receive them — prefer email or a private channel organizers name.
+We will **email the team lead** the promo code (using the address you provide). One request per team. Do not post keys or promo codes in public issue comments.
 
 ## 3. Configure your starter
 

@@ -20,7 +20,7 @@ body:
     id: lead_email
     attributes:
       label: Team lead email
-      description: Organizers use this to send the promo code
+      description: We will email the promo code to this address
       placeholder: lead@example.com
     validations:
       required: true
