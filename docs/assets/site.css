@@ -273,6 +273,79 @@ img {
   align-self: center;
 }
 
+.faq-list {
+  border-top: 1px solid var(--line);
+}
+
+.faq-list details {
+  border-bottom: 1px solid var(--line);
+}
+
+.faq-list summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 0.15rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.faq-list summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-list summary::after {
+  content: "+";
+  flex-shrink: 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--accent);
+  font-size: 1.15rem;
+  line-height: 1;
+  transition: transform 0.15s ease;
+}
+
+.faq-list details[open] summary::after {
+  content: "−";
+}
+
+.faq-list summary:hover {
+  color: var(--accent);
+}
+
+.faq-list .faq-a {
+  padding: 0 0.15rem 1.15rem;
+  color: color-mix(in srgb, var(--ink) 90%, var(--muted));
+  max-width: 46rem;
+}
+
+.faq-list .faq-a p,
+.faq-list .faq-a li {
+  margin: 0 0 0.65rem;
+}
+
+.faq-list .faq-a ul,
+.faq-list .faq-a ol {
+  margin: 0 0 0.65rem;
+  padding-left: 1.25rem;
+}
+
+.faq-list .faq-a p:last-child,
+.faq-list .faq-a ul:last-child,
+.faq-list .faq-a ol:last-child {
+  margin-bottom: 0;
+}
+
+.faq-list .faq-a code {
+  font-size: 0.9em;
+  background: var(--bg-elev);
+  padding: 0.1em 0.35em;
+  border-radius: 2px;
+}
+
 .doc-page {
   padding: 2.5rem 0 4rem;
   animation: rise 0.55s ease-out both;
